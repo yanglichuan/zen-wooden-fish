@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle halo ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,22 A32,32 0 1,1 53.9,22 Z"
+        android:strokeColor="#44F59E0B"
+        android:strokeWidth="2" />
+    <!-- Lotus cushion -->
+    <path
+        android:fillColor="#991B1B"
+        android:pathData="M30,72 Q54,67 78,72 Q78,80 54,80 Q30,80 30,72 Z" />
+    <!-- Wooden fish body -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M30,54 C28,39 43,32 58,34 C72,36 80,45 77,58 C74,69 56,72 42,68 C34,65 31,60 30,54 Z" />
+    <!-- Sound slit -->
+    <path
+        android:fillColor="#230C03"
+        android:pathData="M31,55 Q46,61 60,55"
+        android:strokeColor="#230C03"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+    <path
+        android:fillColor="#230C03"
+        android:pathData="M61,55 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <!-- Eye ring -->
+    <path
+        android:fillColor="#230C03"
+        android:pathData="M43,45 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Mallet -->
+    <path
+        android:pathData="M82,30 L64,41"
+        android:strokeColor="#FDE68A"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M64,41 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>
